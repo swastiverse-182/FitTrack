@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #eaf6ff, #d9f7e8);
+  color: #222;
+  line-height: 1.6;
+  padding-bottom: 60px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 30px 10px 20px;
+  background: #2d2d2d;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+header h1 { font-size: 2.2em; margin-bottom: 8px; letter-spacing: 1px; }
+header .tagline { color: #ccc; font-size: 1em; margin-bottom: 15px; }
+
+/* Navigation */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  background: #4caf50;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: background 0.3s ease;
+}
+nav ul li a:hover { background: #43a047; }
+
+/* Main layout */
+main {
+  width: 90%;
+  max-width: 900px;
+  margin: 25px auto;
+}
+
+/* Card containers */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px 25px;
+  margin-bottom: 25px;
+  transition: transform 0.2s ease;
+}
+.card:hover { transform: translateY(-4px); }
+.card h2 { color: #2d6a4f; margin-bottom: 10px; }
+.card p { font-size: 0.95em; margin-bottom: 15px; color: #444; }
+
+/* Forms */
+form { display: flex; flex-direction: column; gap: 10px; }
+label { font-weight: 600; color: #333; }
+input, select, button {
+  padding: 8px 10px;
+  font-size: 1em;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+input:focus, select:focus { border-color: #4caf50; }
+button {
+  background: #4caf50;
+  color: white;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+button:hover { background: #388e3c; }
+
+/* Result boxes */
+.result-box { margin-top: 10px; background: #f1f8e9; border-left: 5px solid #4caf50; padding: 10px 12px; border-radius: 6px; font-size: 0.95em; }
+
+/* Lists for workouts & goals */
+.workout-planner, .goal-tracker { margin-top: 10px; }
+ul { list-style-type: none; margin-top: 10px; }
+ul li {
+  background: #e8f5e9;
+  margin-bottom: 8px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+ul li.completed { text-decoration: line-through; background: #c8e6c9; color: #555; }
+ul li button {
+  background: #f44336;
+  border: none;
+  color: white;
+  padding: 4px 8px;
+  font-size: 0.8em;
+  border-radius: 5px;
+  cursor: pointer;
+}
+ul li button:hover { background: #d32f2f; }
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #2d2d2d;
+  color: #ccc;
+  padding: 15px 10px;
+  font-size: 0.9em;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Hidden class */
+.hidden { display: none; }
+
+/* Responsive */
+@media (max-width: 600px) {
+  header h1 { font-size: 1.8em; }
+  nav ul { flex-direction: column; gap: 8px; }
+  .card { padding: 15px; }
+  button { font-size: 0.9em; }
+}

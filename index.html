@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitTrack - Your Fitness Companion</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>🏋️‍♂️ FitTrack</h1>
+    <p class="tagline">Plan smart. Train harder. Stay healthy.</p>
+    <nav>
+      <ul>
+        <li><a href="#fitness">Fitness Calculator</a></li>
+        <li><a href="#workouts">Workout Planner</a></li>
+        <li><a href="#goals">Goal Tracker</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Fitness Calculator -->
+    <section id="fitness" class="card">
+      <h2>Fitness Calculator</h2>
+      <p>Calculate your BMI and daily calorie needs.</p>
+      <form id="fitnessForm">
+        <label for="height">Height (cm):</label>
+        <input type="number" id="height" required>
+
+        <label for="weight">Weight (kg):</label>
+        <input type="number" id="weight" required>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" required>
+
+        <label for="gender">Gender:</label>
+        <select id="gender" required>
+          <option value="">Select</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+
+        <label for="activity">Activity Level:</label>
+        <select id="activity" required>
+          <option value="1.2">Sedentary (little/no exercise)</option>
+          <option value="1.375">Lightly active</option>
+          <option value="1.55">Moderately active</option>
+          <option value="1.725">Very active</option>
+        </select>
+
+        <button type="submit">Calculate</button>
+      </form>
+      <div id="resultBox" class="result-box"></div>
+    </section>
+
+    <!-- Workout Planner -->
+    <section id="workouts" class="card">
+      <h2>Workout Routine Planner</h2>
+      <p>Create your weekly workout schedule and stay consistent!</p>
+      <div class="workout-planner">
+        <input type="text" id="workoutInput" placeholder="e.g. Monday - Chest & Triceps">
+        <button id="addWorkout">Add Workout</button>
+        <ul id="workoutList"></ul>
+      </div>
+    </section>
+
+    <!-- Goal Tracker -->
+    <section id="goals" class="card">
+      <h2>Fitness Goal Tracker</h2>
+      <p>Set personal goals and track your achievements over time.</p>
+      <div class="goal-tracker">
+        <input type="text" id="goalInput" placeholder="e.g. Lose 2 kg in 1 month">
+        <button id="addGoal">Add Goal</button>
+        <ul id="goalList"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 FitTrack | Built with ❤️ by Swastika Mitra</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
