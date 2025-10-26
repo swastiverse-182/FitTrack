@@ -5,13 +5,13 @@ It combines a *BMI calculator, **calorie estimator, **workout planner, and **goa
 
 ---
 
-## 🌟 Overview
+##  Overview
 FitTrack is designed for students and beginners who want to build and showcase their first web development project.  
 It focuses on practical fitness tools with an attractive, responsive interface.
 
 ---
 
-## 🚀 Features
+##  Features
 ✅ *BMI Calculator* – Instantly calculates your Body Mass Index (BMI) and category.  
 ✅ *Calorie Estimator* – Calculates your daily calorie requirement based on your details and activity level.  
 ✅ *Workout Planner* – Add, view, and remove your workouts to stay organized.  
@@ -20,7 +20,7 @@ It focuses on practical fitness tools with an attractive, responsive interface.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 | Technology | Purpose |
 |-------------|----------|
 | *HTML5* | Structure of the web app |
@@ -30,7 +30,7 @@ It focuses on practical fitness tools with an attractive, responsive interface.
 
 ---
 
-## 🧠 How to Use
+##  How to Use
 1. Open index.html in any browser.  
 2. Enter your *height and weight* to calculate BMI.  
 3. Add *age, gender, and activity level* to get your calorie needs.  
